@@ -1,7 +1,7 @@
-package com.artformgames.plugin.togglepvp.command;
+package com.eashweaver.plugin.togglepvp.command;
 
-import com.artformgames.plugin.togglepvp.handler.PVPHandler;
-import com.artformgames.plugin.togglepvp.conf.PluginMessages;
+import com.eashweaver.plugin.togglepvp.handler.PVPHandler;
+import com.eashweaver.plugin.togglepvp.conf.PluginMessages;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;

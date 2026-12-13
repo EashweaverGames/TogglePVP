@@ -1,12 +1,12 @@
-package com.artformgames.plugin.togglepvp;
+package com.eashweaver.plugin.togglepvp;
 
 import cc.carm.lib.easyplugin.EasyPlugin;
 import cc.carm.lib.mineconfiguration.bukkit.MineConfiguration;
-import com.artformgames.core.utils.GHUpdateChecker;
-import com.artformgames.plugin.togglepvp.command.TogglePVPCommand;
-import com.artformgames.plugin.togglepvp.conf.PluginConfig;
-import com.artformgames.plugin.togglepvp.conf.PluginMessages;
-import com.artformgames.plugin.togglepvp.handler.PVPHandler;
+import com.eashweaver.core.utils.GHUpdateChecker;
+import com.eashweaver.plugin.togglepvp.command.TogglePVPCommand;
+import com.eashweaver.plugin.togglepvp.conf.PluginConfig;
+import com.eashweaver.plugin.togglepvp.conf.PluginMessages;
+import com.eashweaver.plugin.togglepvp.handler.PVPHandler;
 import dev.rollczi.litecommands.bukkit.LiteCommandsBukkit;
 
 public class Main extends EasyPlugin {

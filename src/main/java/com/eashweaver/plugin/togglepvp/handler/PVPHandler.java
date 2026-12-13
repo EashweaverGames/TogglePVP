@@ -1,11 +1,11 @@
-package com.artformgames.plugin.togglepvp.handler;
+package com.eashweaver.plugin.togglepvp.handler;
 
-import com.artformgames.core.ArtCore;
-import com.artformgames.core.function.settings.SettingsType;
-import com.artformgames.core.function.settings.UserSettingsData;
-import com.artformgames.core.function.settings.values.BooleanSettingsType;
-import com.artformgames.plugin.togglepvp.conf.PluginConfig;
-import com.artformgames.plugin.togglepvp.conf.PluginMessages;
+import com.eashweaver.core.ArtCore;
+import com.eashweaver.core.function.settings.SettingsType;
+import com.eashweaver.core.function.settings.UserSettingsData;
+import com.eashweaver.core.function.settings.values.BooleanSettingsType;
+import com.eashweaver.plugin.togglepvp.conf.PluginConfig;
+import com.eashweaver.plugin.togglepvp.conf.PluginMessages;
 import org.bukkit.entity.Player;
 import org.bukkit.entity.Projectile;
 import org.bukkit.event.EventHandler;

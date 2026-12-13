@@ -1,4 +1,4 @@
-package com.artformgames.plugin.togglepvp.conf;
+package com.eashweaver.plugin.togglepvp.conf;
 
 import cc.carm.lib.configuration.core.ConfigurationRoot;
 import cc.carm.lib.configuration.core.annotation.HeaderComment;
